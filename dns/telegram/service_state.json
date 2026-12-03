@@ -18,22 +18,6 @@
       "first_seen": "2026-08-20T07:41:44Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 302,
-          "ip": "149.154.166.110",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 302,
-          "ip": "149.154.166.110",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 302,
           "ip": "149.154.166.110",
@@ -248,19 +232,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 302,
+          "ip": "149.154.166.110",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "api.telegram.org",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "149.154.166.110"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -418,22 +410,6 @@
       "first_seen": "2026-08-20T07:41:44Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 404,
-          "ip": "149.154.166.100",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 404,
-          "ip": "149.154.166.100",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 404,
           "ip": "149.154.166.100",
@@ -648,19 +624,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 404,
+          "ip": "149.154.166.100",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "cloud.telegram.org",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "149.154.166.100"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -682,22 +666,6 @@
       "first_seen": "2026-10-09T00:25:45Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 200,
-          "ip": "149.154.164.13",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 200,
-          "ip": "149.154.164.13",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 200,
           "ip": "149.154.164.13",
@@ -912,19 +880,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 200,
+          "ip": "149.154.164.13",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "comments.app",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "149.154.164.13"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -946,22 +922,6 @@
       "first_seen": "2026-10-09T00:25:45Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 200,
-          "ip": "95.161.64.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 200,
-          "ip": "95.161.64.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 200,
           "ip": "95.161.64.99",
@@ -1176,19 +1136,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 200,
+          "ip": "95.161.64.99",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "contest.com",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "95.161.64.99"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -1210,22 +1178,6 @@
       "first_seen": "2026-08-20T07:41:44Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 200,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 200,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 200,
           "ip": "149.154.167.99",
@@ -1440,19 +1392,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 200,
+          "ip": "149.154.167.99",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "desktop.telegram.org",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "149.154.167.99"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -1474,22 +1434,6 @@
       "first_seen": "2026-10-09T00:25:45Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 200,
-          "ip": "104.20.26.203",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 200,
-          "ip": "104.20.26.203",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 200,
           "ip": "104.20.26.203",
@@ -1704,20 +1648,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 200,
+          "ip": "104.20.26.203",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "fragment.com",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "104.20.26.203",
         "172.66.170.24"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -1739,22 +1691,6 @@
       "first_seen": "2026-08-20T07:41:44Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 404,
-          "ip": "18.184.99.30",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.2",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 404,
-          "ip": "18.184.99.30",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.2",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 404,
           "ip": "18.184.99.30",
@@ -1969,19 +1905,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.2",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 404,
+          "ip": "18.184.99.30",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.2",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "gbot.integrations.telegram.org",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "18.184.99.30"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -2003,22 +1947,6 @@
       "first_seen": "2026-10-09T00:25:45Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 200,
-          "ip": "149.154.164.13",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 200,
-          "ip": "149.154.164.13",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 200,
           "ip": "149.154.164.13",
@@ -2233,19 +2161,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 200,
+          "ip": "149.154.164.13",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "graph.org",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "149.154.164.13"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -2254,7 +2190,7 @@
         {
           "cipher": "TLS_AES_128_GCM_SHA256",
           "http_status": 200,
-          "ip": "13.226.238.51",
+          "ip": "18.155.173.17",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -2267,22 +2203,6 @@
       "first_seen": "2026-11-17T22:56:24Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 200,
-          "ip": "18.160.213.14",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 200,
-          "ip": "18.160.213.14",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 200,
           "ip": "18.155.173.17",
@@ -2497,30 +2417,38 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 200,
+          "ip": "18.155.173.17",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "macos-beta.telegram.org",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
-        "13.226.238.51",
-        "13.226.238.52",
-        "13.226.238.87"
+        "18.155.173.17",
+        "18.155.173.18",
+        "18.155.173.4"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
     "macos.telegram.org": {
       "attempts": [
         {
-          "cipher": "TLS_AES_256_GCM_SHA384",
+          "cipher": "TLS_AES_128_GCM_SHA256",
           "http_status": 200,
-          "ip": "149.154.167.99",
+          "ip": "52.85.132.107",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -2533,22 +2461,6 @@
       "first_seen": "2026-08-20T07:41:44Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 200,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 200,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 200,
           "ip": "149.154.167.99",
@@ -2763,19 +2675,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 200,
+          "ip": "52.85.132.107",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "macos.telegram.org",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
-        "149.154.167.99"
+        "52.85.132.107",
+        "52.85.132.124",
+        "52.85.132.38"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -2797,22 +2719,6 @@
       "first_seen": "2026-08-20T07:41:44Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 403,
-          "ip": "149.154.164.3",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 403,
-          "ip": "149.154.164.3",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 403,
           "ip": "149.154.164.3",
@@ -3027,19 +2933,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 403,
+          "ip": "149.154.164.3",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "macupdates.telegram.org",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "149.154.164.3"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -3052,28 +2966,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 335,
+      "consecutive_failures": 336,
       "ever_alive": false,
-      "failure_observations": 335,
+      "failure_observations": 336,
       "failure_since": "2026-08-20T09:36:06Z",
       "first_seen": "2026-08-20T07:41:44Z",
       "history": [
-        {
-          "at": "2026-11-18T11:50:51Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-11-19T11:47:38Z",
           "result": "FAILURE",
@@ -3289,15 +3187,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
-      "history_failures": 29,
-      "history_samples": 29,
+      "history_failures": 28,
+      "history_samples": 28,
       "history_successes": 0,
       "hostname": "mail.telegram.org",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": {
-        "at": "2026-12-02T06:59:22Z",
+        "at": "2026-12-03T11:41:19Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -3328,28 +3234,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 335,
+      "consecutive_failures": 336,
       "ever_alive": false,
-      "failure_observations": 335,
+      "failure_observations": 336,
       "failure_since": "2026-08-20T09:36:06Z",
       "first_seen": "2026-08-20T07:41:44Z",
       "history": [
-        {
-          "at": "2026-11-18T11:50:51Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-11-19T11:47:38Z",
           "result": "FAILURE",
@@ -3565,15 +3455,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
-      "history_failures": 29,
-      "history_samples": 29,
+      "history_failures": 28,
+      "history_samples": 28,
       "history_successes": 0,
       "hostname": "mx101.telegram.org",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": {
-        "at": "2026-12-02T06:59:22Z",
+        "at": "2026-12-03T11:41:19Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -3604,28 +3502,12 @@
           "status": "TLS_CERT_ERROR"
         }
       ],
-      "consecutive_failures": 335,
+      "consecutive_failures": 336,
       "ever_alive": false,
-      "failure_observations": 335,
+      "failure_observations": 336,
       "failure_since": "2026-08-20T09:36:06Z",
       "first_seen": "2026-08-20T07:41:44Z",
       "history": [
-        {
-          "at": "2026-11-18T11:50:51Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TLS_CERT_ERROR"
-          ],
-          "type": "TLS_CERT_ERROR"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TLS_CERT_ERROR"
-          ],
-          "type": "TLS_CERT_ERROR"
-        },
         {
           "at": "2026-11-19T11:47:38Z",
           "result": "FAILURE",
@@ -3841,15 +3723,23 @@
             "TLS_CERT_ERROR"
           ],
           "type": "TLS_CERT_ERROR"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TLS_CERT_ERROR"
+          ],
+          "type": "TLS_CERT_ERROR"
         }
       ],
-      "history_failures": 29,
-      "history_samples": 29,
+      "history_failures": 28,
+      "history_samples": 28,
       "history_successes": 0,
       "hostname": "mx110.telegram.org",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": {
-        "at": "2026-12-02T06:59:22Z",
+        "at": "2026-12-03T11:41:19Z",
         "attempts": [
           {
             "detail": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1035)",
@@ -3889,22 +3779,6 @@
       "first_seen": "2026-08-20T07:41:44Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 302,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 302,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 302,
           "ip": "149.154.167.99",
@@ -4119,19 +3993,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 302,
+          "ip": "149.154.167.99",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "my.telegram.org",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "149.154.167.99"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -4153,22 +4035,6 @@
       "first_seen": "2026-08-20T07:41:44Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 403,
-          "ip": "149.154.167.220",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 403,
-          "ip": "149.154.167.220",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 403,
           "ip": "149.154.167.220",
@@ -4383,19 +4249,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 403,
+          "ip": "149.154.167.220",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "osx.telegram.org",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "149.154.167.220"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -4417,22 +4291,6 @@
       "first_seen": "2026-10-09T00:25:45Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 200,
-          "ip": "149.154.164.13",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 200,
-          "ip": "149.154.164.13",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 200,
           "ip": "149.154.164.13",
@@ -4647,19 +4505,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 200,
+          "ip": "149.154.164.13",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "quiz.directory",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "149.154.164.13"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -4681,22 +4547,6 @@
       "first_seen": "2026-08-20T07:41:44Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 302,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 302,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 302,
           "ip": "149.154.167.99",
@@ -4911,19 +4761,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 302,
+          "ip": "149.154.167.99",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "t.me",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "149.154.167.99"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -4945,22 +4803,6 @@
       "first_seen": "2026-10-09T00:25:45Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 302,
-          "ip": "188.166.3.205",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.2",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 302,
-          "ip": "188.166.3.205",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.2",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 302,
           "ip": "188.166.3.205",
@@ -5175,19 +5017,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 302,
+          "ip": "143.198.248.7",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "tdesktop.com",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "143.198.248.7"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -5209,22 +5059,6 @@
       "first_seen": "2026-10-09T00:25:45Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 200,
-          "ip": "95.161.64.100",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 200,
-          "ip": "95.161.64.100",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 200,
           "ip": "95.161.64.100",
@@ -5439,19 +5273,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 200,
+          "ip": "95.161.64.100",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "telega.one",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "95.161.64.100"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -5473,22 +5315,6 @@
       "first_seen": "2026-10-09T00:25:45Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 200,
-          "ip": "149.154.164.13",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 200,
-          "ip": "149.154.164.13",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 200,
           "ip": "149.154.164.13",
@@ -5703,19 +5529,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 200,
+          "ip": "149.154.164.13",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "telegra.ph",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "149.154.164.13"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -5873,22 +5707,6 @@
       "first_seen": "2026-10-09T00:25:45Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 200,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 200,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 200,
           "ip": "149.154.167.99",
@@ -6103,19 +5921,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 200,
+          "ip": "149.154.167.99",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "telegram.dog",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "149.154.167.99"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -6137,22 +5963,6 @@
       "first_seen": "2026-08-20T07:41:44Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 302,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 302,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 302,
           "ip": "149.154.167.99",
@@ -6367,19 +6177,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 302,
+          "ip": "149.154.167.99",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "telegram.me",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "149.154.167.99"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -6401,22 +6219,6 @@
       "first_seen": "2026-08-20T07:41:44Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 200,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 200,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 200,
           "ip": "149.154.167.99",
@@ -6631,19 +6433,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 200,
+          "ip": "149.154.167.99",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "telegram.org",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "149.154.167.99"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -6665,22 +6475,6 @@
       "first_seen": "2026-10-09T00:25:45Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 200,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 200,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 200,
           "ip": "149.154.167.99",
@@ -6895,19 +6689,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 200,
+          "ip": "149.154.167.99",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "telegram.space",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "149.154.167.99"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -6929,22 +6731,6 @@
       "first_seen": "2026-10-09T00:25:45Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 200,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 200,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 200,
           "ip": "149.154.167.99",
@@ -7159,19 +6945,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 200,
+          "ip": "149.154.167.99",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "telesco.pe",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "149.154.167.99"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -7193,22 +6987,6 @@
       "first_seen": "2026-10-09T00:25:45Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 302,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 302,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 302,
           "ip": "149.154.167.99",
@@ -7423,19 +7201,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 302,
+          "ip": "149.154.167.99",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "tg.dev",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "149.154.167.99"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -7457,22 +7243,6 @@
       "first_seen": "2026-10-09T00:25:45Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 200,
-          "ip": "104.26.14.213",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 200,
-          "ip": "104.26.14.213",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 200,
           "ip": "104.26.14.213",
@@ -7687,13 +7457,21 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 200,
+          "ip": "104.26.14.213",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "ton.org",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "104.26.14.213",
@@ -7701,7 +7479,7 @@
         "172.67.71.168"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -7723,22 +7501,6 @@
       "first_seen": "2026-09-11T17:46:17Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 301,
-          "ip": "149.154.161.151",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 301,
-          "ip": "149.154.161.151",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 301,
           "ip": "149.154.161.151",
@@ -7953,13 +7715,21 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 301,
+          "ip": "149.154.161.151",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "tonbridge.telegram.org",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": {
         "at": "2026-09-11T22:38:09Z",
         "attempts": [
@@ -7979,7 +7749,7 @@
         "149.154.161.151"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -8001,22 +7771,6 @@
       "first_seen": "2026-10-09T00:25:45Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 200,
-          "ip": "95.161.64.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 200,
-          "ip": "95.161.64.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 200,
           "ip": "95.161.64.99",
@@ -8231,19 +7985,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 200,
+          "ip": "95.161.64.99",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "tx.me",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "95.161.64.99"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -8401,22 +8163,6 @@
       "first_seen": "2026-08-20T07:41:44Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 200,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 200,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 200,
           "ip": "149.154.167.99",
@@ -8631,19 +8377,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 200,
+          "ip": "149.154.167.99",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "web.telegram.org",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "149.154.167.99"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -8665,22 +8419,6 @@
       "first_seen": "2026-08-20T07:41:44Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 302,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 302,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 302,
           "ip": "149.154.167.99",
@@ -8895,19 +8633,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 302,
+          "ip": "149.154.167.99",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "www.t.me",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "149.154.167.99"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -8929,22 +8675,6 @@
       "first_seen": "2026-08-20T07:41:44Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 302,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 302,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 302,
           "ip": "149.154.167.99",
@@ -9159,19 +8889,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 302,
+          "ip": "149.154.167.99",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "www.telegram.me",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "149.154.167.99"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -9193,22 +8931,6 @@
       "first_seen": "2026-08-20T07:41:44Z",
       "history": [
         {
-          "at": "2026-11-18T11:50:51Z",
-          "http_status": 200,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-18T22:36:47Z",
-          "http_status": 200,
-          "ip": "149.154.167.99",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-11-19T11:47:38Z",
           "http_status": 200,
           "ip": "149.154.167.99",
@@ -9423,23 +9145,31 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-03T11:41:19Z",
+          "http_status": 200,
+          "ip": "149.154.167.99",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 28,
+      "history_successes": 28,
       "hostname": "www.telegram.org",
-      "last_check": "2026-12-02T06:59:22Z",
+      "last_check": "2026-12-03T11:41:19Z",
       "last_failure": null,
       "last_ipv4": [
         "149.154.167.99"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-02T06:59:22Z",
+      "last_success": "2026-12-03T11:41:19Z",
       "stability_score": 100.0,
       "status": "alive"
     }
   },
-  "updated_at": "2026-12-02T06:59:22Z",
+  "updated_at": "2026-12-03T11:41:19Z",
   "version": 3
 }
