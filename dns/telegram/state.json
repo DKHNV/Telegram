@@ -10,11 +10,11 @@
       "ipv4": [
         "149.154.166.110"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_failure": null,
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -94,11 +94,11 @@
       "ipv4": [
         "149.154.166.100"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_failure": null,
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -141,10 +141,10 @@
       "ipv4": [
         "149.154.164.13"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -187,10 +187,10 @@
       "ipv4": [
         "95.161.64.99"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -233,11 +233,11 @@
       "ipv4": [
         "149.154.167.99"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_failure": null,
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -281,10 +281,10 @@
         "104.20.26.203",
         "172.66.170.24"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -330,11 +330,11 @@
       "ipv4": [
         "18.184.99.30"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_failure": null,
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -378,10 +378,10 @@
       "ipv4": [
         "149.154.164.13"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -422,19 +422,19 @@
       "first_seen": "2026-11-17T22:56:24Z",
       "hostname": "macos-beta.telegram.org",
       "ipv4": [
-        "3.161.136.7",
-        "3.161.136.27",
-        "3.161.136.59",
-        "3.161.136.106",
-        "13.226.238.51",
-        "13.226.238.52",
-        "13.226.238.87",
-        "13.226.238.99"
+        "3.169.231.15",
+        "3.169.231.17",
+        "3.169.231.42",
+        "3.169.231.88",
+        "18.155.173.4",
+        "18.155.173.8",
+        "18.155.173.17",
+        "18.155.173.18"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -442,30 +442,30 @@
         "1.1.1.1": {
           "canonical_name": "d15onumkm4d8rt.cloudfront.net",
           "ipv4": [
-            "3.161.136.7",
-            "3.161.136.27",
-            "3.161.136.59",
-            "3.161.136.106"
+            "3.169.231.15",
+            "3.169.231.17",
+            "3.169.231.42",
+            "3.169.231.88"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "d15onumkm4d8rt.cloudfront.net",
           "ipv4": [
-            "3.161.136.7",
-            "3.161.136.27",
-            "3.161.136.59",
-            "3.161.136.106"
+            "18.155.173.4",
+            "18.155.173.8",
+            "18.155.173.17",
+            "18.155.173.18"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "d15onumkm4d8rt.cloudfront.net",
           "ipv4": [
-            "13.226.238.51",
-            "13.226.238.52",
-            "13.226.238.87",
-            "13.226.238.99"
+            "3.169.231.15",
+            "3.169.231.17",
+            "3.169.231.42",
+            "3.169.231.88"
           ],
           "status": "OK"
         }
@@ -484,20 +484,20 @@
       "first_seen": "2026-08-20T07:10:41Z",
       "hostname": "macos.telegram.org",
       "ipv4": [
-        "3.162.112.10",
-        "3.162.112.27",
-        "3.162.112.91",
-        "3.162.112.107",
-        "13.249.180.5",
-        "13.249.180.87",
-        "13.249.180.115",
-        "13.249.180.116"
+        "52.85.132.38",
+        "52.85.132.46",
+        "52.85.132.107",
+        "52.85.132.124",
+        "65.9.126.38",
+        "65.9.126.59",
+        "65.9.126.71",
+        "65.9.126.85"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_failure": null,
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -505,30 +505,30 @@
         "1.1.1.1": {
           "canonical_name": "d1muswcam26i3k.cloudfront.net",
           "ipv4": [
-            "13.249.180.5",
-            "13.249.180.87",
-            "13.249.180.115",
-            "13.249.180.116"
+            "65.9.126.38",
+            "65.9.126.59",
+            "65.9.126.71",
+            "65.9.126.85"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "d1muswcam26i3k.cloudfront.net",
           "ipv4": [
-            "13.249.180.5",
-            "13.249.180.87",
-            "13.249.180.115",
-            "13.249.180.116"
+            "52.85.132.38",
+            "52.85.132.46",
+            "52.85.132.107",
+            "52.85.132.124"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "d1muswcam26i3k.cloudfront.net",
           "ipv4": [
-            "3.162.112.10",
-            "3.162.112.27",
-            "3.162.112.91",
-            "3.162.112.107"
+            "65.9.126.38",
+            "65.9.126.59",
+            "65.9.126.71",
+            "65.9.126.85"
           ],
           "status": "OK"
         }
@@ -550,11 +550,11 @@
       "ipv4": [
         "149.154.164.3"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_failure": null,
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -598,11 +598,11 @@
       "ipv4": [
         "95.161.64.16"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_failure": null,
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -646,11 +646,11 @@
       "ipv4": [
         "95.161.64.16"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_failure": null,
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -694,11 +694,11 @@
       "ipv4": [
         "149.154.162.247"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_failure": null,
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -742,11 +742,11 @@
       "ipv4": [
         "149.154.167.99"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_failure": null,
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -789,11 +789,11 @@
       "ipv4": [
         "149.154.167.220"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_failure": null,
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -836,10 +836,10 @@
       "ipv4": [
         "149.154.164.13"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -919,11 +919,11 @@
       "ipv4": [
         "149.154.167.99"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_failure": null,
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -967,10 +967,10 @@
       "ipv4": [
         "143.198.248.7"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1013,10 +1013,10 @@
       "ipv4": [
         "95.161.64.100"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1059,10 +1059,10 @@
       "ipv4": [
         "149.154.164.13"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1141,10 +1141,10 @@
       "ipv4": [
         "149.154.167.99"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1187,11 +1187,11 @@
       "ipv4": [
         "149.154.167.99"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_failure": null,
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1235,11 +1235,11 @@
       "ipv4": [
         "149.154.167.99"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_failure": null,
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1283,10 +1283,10 @@
       "ipv4": [
         "149.154.167.99"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1329,10 +1329,10 @@
       "ipv4": [
         "149.154.167.99"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1375,10 +1375,10 @@
       "ipv4": [
         "149.154.167.99"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1423,10 +1423,10 @@
         "104.26.15.213",
         "172.67.71.168"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1475,10 +1475,10 @@
       "ipv4": [
         "149.154.161.151"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1521,10 +1521,10 @@
       "ipv4": [
         "95.161.64.99"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1603,11 +1603,11 @@
       "ipv4": [
         "149.154.167.99"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_failure": null,
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1643,18 +1643,18 @@
     },
     "www.api.telegram.org": {
       "canonical_name": null,
-      "consecutive_negative_checks": 44,
+      "consecutive_negative_checks": 45,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-20T07:24:52Z",
       "hostname": "www.api.telegram.org",
       "ipv4": [],
-      "last_check": "2026-12-04T08:44:36Z",
-      "last_failure": "2026-12-04T08:44:36Z",
-      "last_negative": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
+      "last_failure": "2026-12-04T18:03:45Z",
+      "last_negative": "2026-12-04T18:03:45Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 44,
+      "negative_observations": 45,
       "negative_since": "2026-11-12T21:51:10Z",
       "quarantined_at": "2026-11-19T22:40:48Z",
       "resolver_results": {
@@ -1871,11 +1871,11 @@
       "ipv4": [
         "149.154.167.99"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_failure": null,
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1918,11 +1918,11 @@
       "ipv4": [
         "149.154.167.99"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_failure": null,
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1965,11 +1965,11 @@
       "ipv4": [
         "149.154.167.99"
       ],
-      "last_check": "2026-12-04T08:44:36Z",
+      "last_check": "2026-12-04T18:03:45Z",
       "last_failure": null,
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-04T08:44:36Z",
+      "last_success": "2026-12-04T18:03:45Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2039,6 +2039,6 @@
       "status": "expired"
     }
   },
-  "updated_at": "2026-12-04T08:44:36Z",
+  "updated_at": "2026-12-04T18:03:45Z",
   "version": 2
 }
