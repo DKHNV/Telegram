@@ -4,20 +4,20 @@
       "t.me": {
         "after": 17928704020,
         "caught_up": true,
-        "last_poll": "2026-12-16T09:30:42Z"
+        "last_poll": "2026-12-16T22:39:08Z"
       },
       "telegram.me": {
         "after": 17558289689,
         "caught_up": true,
-        "last_poll": "2026-12-16T09:30:42Z"
+        "last_poll": "2026-12-16T22:39:08Z"
       },
       "telegram.org": {
         "after": 18952804368,
         "caught_up": true,
-        "last_poll": "2026-12-16T09:30:42Z"
+        "last_poll": "2026-12-16T22:39:08Z"
       }
     }
   },
-  "updated_at": "2026-12-16T09:30:42Z",
+  "updated_at": "2026-12-16T22:39:08Z",
   "version": 2
 }
