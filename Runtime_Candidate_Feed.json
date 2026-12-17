@@ -71,7 +71,7 @@
       "last_external_at": "2026-12-16T10:03:37Z",
       "last_observed": "2026-12-16T10:03:38Z",
       "observation_count": 1,
-      "presence_cycles": 281,
+      "presence_cycles": 352,
       "reactivation_count": 0,
       "seen_dates": [
         "2026-12-16"
@@ -141,8 +141,8 @@
       "suffix": "telegram.me"
     }
   ],
-  "content_hash": "0866f8926752676f29443b28f10f799efe2e68dbcb80f2bc4905d911c69fbbe3",
-  "generated_at": "2026-12-17T09:59:13Z",
+  "content_hash": "81018df1303fb3df421667ca94afc2cadb93cafdb047c37d5f5cd7c193c8b650",
+  "generated_at": "2026-12-17T16:00:23Z",
   "hash_algorithm": "sha256",
   "history_scope": "since_analytics_start",
   "observer_id": "76e41c45-c36a-471f-9aa1-7db362959514",
