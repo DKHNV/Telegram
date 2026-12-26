@@ -1,6 +1,6 @@
 # Telegram DNS Maintenance Report
 
-Generated: `2026-12-26T10:10:59Z`
+Generated: `2026-12-26T19:26:25Z`
 
 ## DNS lifecycle
 
@@ -27,26 +27,27 @@ Generated: `2026-12-26T10:10:59Z`
 The score is based on measured HTTPS/TLS checks within the configured calendar-day window. SKIPPED observations are excluded.
 
 Measured hosts: **34**
-Average stability: **91.2%**
+Average stability: **91.1%**
 
 ## Current HTTPS/TLS failures
 
 | Type | Hosts |
 |---|---:|
-| TIMEOUT | 2 |
+| TIMEOUT | 3 |
 | TLS_CERT_ERROR | 1 |
 
 ### Failure details
 
 | Hostname | State | Since | Observations | Last error | IPv4 | Stability | Samples |
 |---|---|---|---:|---|---|---:|---:|
-| `mail.telegram.org` | dead | `2026-08-20T09:36:06Z` | 384 | TIMEOUT | 95.161.64.16 | 0.0 | 34 |
-| `mx101.telegram.org` | dead | `2026-08-20T09:36:06Z` | 384 | TIMEOUT | 95.161.64.16 | 0.0 | 34 |
-| `mx110.telegram.org` | dead | `2026-08-20T09:36:06Z` | 384 | TLS_CERT_ERROR | 149.154.162.247 | 0.0 | 34 |
+| `mail.telegram.org` | dead | `2026-08-20T09:36:06Z` | 385 | TIMEOUT | 95.161.64.16 | 0.0 | 34 |
+| `mx101.telegram.org` | dead | `2026-08-20T09:36:06Z` | 385 | TIMEOUT | 95.161.64.16 | 0.0 | 34 |
+| `mx110.telegram.org` | dead | `2026-08-20T09:36:06Z` | 385 | TLS_CERT_ERROR | 149.154.162.247 | 0.0 | 34 |
+| `osx.telegram.org` | alive | `2026-12-26T19:26:25Z` | 1 | TIMEOUT | 149.154.167.220 | 97.1 | 34 |
 
 ## Discovery
 
-Discovery state updated: `2026-12-26T10:10:59Z`
+Discovery state updated: `2026-12-26T19:26:25Z`
 
 ## Notes
 
