@@ -1,7 +1,7 @@
 {
   "candidates": {
     "106eb07060c73b757eb36c99144afc60e11d4c6a9e6a0d470087ebb527d690e8": {
-      "classified_at": "2026-12-26T01:15:33Z",
+      "classified_at": "2026-12-26T10:10:59Z",
       "decision": "candidate",
       "eligibility": {
         "criteria": {
@@ -39,7 +39,7 @@
       "version": 1
     },
     "2c1ab381a36fca8af43c438687710ebafce45d63ee8a3fa0977e6674edc717d2": {
-      "classified_at": "2026-12-26T01:15:33Z",
+      "classified_at": "2026-12-26T10:10:59Z",
       "decision": "observed",
       "eligibility": {
         "criteria": {
@@ -77,7 +77,7 @@
       "version": 1
     },
     "6a46f63ae2bb4edbc66ccfb13d7e0f326aceb260b2daf91572097a78cda7e801": {
-      "classified_at": "2026-12-26T01:15:33Z",
+      "classified_at": "2026-12-26T10:10:59Z",
       "decision": "observe_only",
       "evidence": {
         "active_cycles": 7,
@@ -99,7 +99,7 @@
       "version": 1
     },
     "729731436977372fd679c9a3c29ad9a20fccdd4d55626826d78fa1a2086f685b": {
-      "classified_at": "2026-12-26T01:15:33Z",
+      "classified_at": "2026-12-26T10:10:59Z",
       "decision": "observe_only",
       "evidence": {
         "active_cycles": 9,
@@ -121,7 +121,7 @@
       "version": 1
     },
     "916c939354e556ce225df179540c47cc089c7af0cfee2ba51837a5f898270bc3": {
-      "classified_at": "2026-12-26T01:15:33Z",
+      "classified_at": "2026-12-26T10:10:59Z",
       "decision": "observe_only",
       "evidence": {
         "active_cycles": 12,
@@ -143,7 +143,7 @@
       "version": 1
     },
     "dffde342245ff88158d2083722c37d988f71b3a1eb05f4aacec83958ee90d35d": {
-      "classified_at": "2026-12-26T01:15:33Z",
+      "classified_at": "2026-12-26T10:10:59Z",
       "decision": "observe_only",
       "evidence": {
         "active_cycles": 16,
@@ -165,7 +165,7 @@
       "version": 1
     },
     "e9c528e7403631d28458bead11c82f85f2e4bf6dd6452d0c2befda03f93f8735": {
-      "classified_at": "2026-12-26T01:15:33Z",
+      "classified_at": "2026-12-26T10:10:59Z",
       "decision": "observe_only",
       "evidence": {
         "active_cycles": 16,
@@ -187,7 +187,7 @@
       "version": 1
     }
   },
-  "classified_at": "2026-12-26T01:15:33Z",
+  "classified_at": "2026-12-26T10:10:59Z",
   "counts": {
     "candidate": 1,
     "observe_only": 5,
@@ -198,6 +198,6 @@
   "service": "telegram",
   "source_content_hash": "989b54b5c3c19a04299e627a73f380b42d4110fcbe73bc1f08bcdbf570cde059",
   "source_generated_at": "2026-12-18T21:57:22Z",
-  "source_last_intake_at": "2026-12-26T01:15:33Z",
+  "source_last_intake_at": "2026-12-26T10:10:59Z",
   "version": 1
 }
