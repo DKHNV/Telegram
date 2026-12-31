@@ -3,21 +3,21 @@
     "certspotter": {
       "t.me": {
         "after": 17928704020,
-        "caught_up": true,
-        "last_poll": "2026-12-31T11:08:50Z"
+        "caught_up": false,
+        "last_poll": "2026-12-31T21:25:36Z"
       },
       "telegram.me": {
         "after": 17558289689,
         "caught_up": true,
-        "last_poll": "2026-12-31T11:08:50Z"
+        "last_poll": "2026-12-31T21:25:36Z"
       },
       "telegram.org": {
         "after": 19135576349,
         "caught_up": true,
-        "last_poll": "2026-12-31T11:08:50Z"
+        "last_poll": "2026-12-31T21:25:36Z"
       }
     }
   },
-  "updated_at": "2026-12-31T11:08:50Z",
+  "updated_at": "2026-12-31T21:25:36Z",
   "version": 2
 }
